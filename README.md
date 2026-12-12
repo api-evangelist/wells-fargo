@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Wells Fargo is a diversified, community-based financial services company providing banking, investment, mortgage, and consumer and commercial finance through thousands of stores and digital channels. Wells Fargo operates a comprehensive developer portal at developer.wellsfargo.com offering open banking APIs for payments, account data, and treasury management. The Gateway API platform handles over 1.5 billion API calls annually and supports commercial banking customers with ACH, wire, RTP, FedNow, and data reporting capabilities.
+Wells Fargo is a diversified, community‑based financial services company that provides banking, investment, mortgage, and consumer and commercial finance through thousands of physical locations and digital channels. The firm operates a comprehensive developer portal at developer.wellsfargo.com, offering open banking APIs for payments, account data, and treasury management. Its Gateway API platform processes over 1.5 billion API calls annually, supporting commercial banking customers with ACH, wire, RTP, FedNow, and extensive data reporting capabilities. Wells Fargo emphasizes community strengthening, economic empowerment, and sustainability across its services.
 
-**Areas:** Fortune 100 · Banking · Consumer Banking
+**Areas:** Fortune 100 · Banking · Consumer Banking · Finance · Open Banking · Payments
 
 ## Wells Fargo on APIs.io
 
@@ -75,21 +75,15 @@ Everything profiled for Wells Fargo is published on APIs.io rather than in this 
 ### APIs (6)
 
 - [Wells Fargo ACH Payments API](https://apis.io/apis/wells-fargo/ach-payments-api/) — The Wells Fargo ACH Payments API enables commercial banking customers to initiate ACH credit and debit transactions, including same-day ACH, for payroll,…
-- [wells-fargo Accounts API](https://apis.io/apis/wells-fargo/wells-fargo-accounts-api/) — Account information and balance queries.
 - [wells-fargo Payment Batches API](https://apis.io/apis/wells-fargo/wells-fargo-payment-batches-api/) — Batch ACH payment file management.
 - [wells-fargo Payment Returns API](https://apis.io/apis/wells-fargo/wells-fargo-payment-returns-api/) — ACH return and NOC (Notification of Change) processing.
 - [wells-fargo Payments API](https://apis.io/apis/wells-fargo/wells-fargo-payments-api/) — Initiate and manage payments.
-- [wells-fargo Transactions API](https://apis.io/apis/wells-fargo/wells-fargo-transactions-api/) — Retrieve and search account transaction data.
+- [Wells Fargo Accounts API](https://apis.io/apis/wells-fargo/wells-fargo-accounts-api/) — Account information and balance queries.
+- [Wells Fargo Transactions API](https://apis.io/apis/wells-fargo/wells-fargo-transactions-api/) — Retrieve and search account transaction data.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
-
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/wells-fargo/](https://apis.io/graphqls/wells-fargo/wells-fargo-graphql/)
 
 #### Agentic access (1)
 
@@ -145,6 +139,17 @@ Postman and Open Collection request collections.
 - [Wells Fargo Account Transactions Accounts Payments API](https://apis.io/collections/wells-fargo/open-wells-fargo-payments-api/)
 - [Wells Fargo Account Accounts Transactions API](https://apis.io/collections/wells-fargo/open-wells-fargo-transactions-api/)
 
+#### Overlays (6)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Wells Fargo Accounts Api Phrasing Overlay](https://apis.io/overlays/wells-fargo/wells-fargo-accounts-api-phrasing-overlay/)
+- [Wells Fargo Ach Payments Api Phrasing Overlay](https://apis.io/overlays/wells-fargo/wells-fargo-ach-payments-api-phrasing-overlay/)
+- [Wells Fargo Payment Batches Api Phrasing Overlay](https://apis.io/overlays/wells-fargo/wells-fargo-payment-batches-api-phrasing-overlay/)
+- [Wells Fargo Payment Returns Api Phrasing Overlay](https://apis.io/overlays/wells-fargo/wells-fargo-payment-returns-api-phrasing-overlay/)
+- [Wells Fargo Payments Api Phrasing Overlay](https://apis.io/overlays/wells-fargo/wells-fargo-payments-api-phrasing-overlay/)
+- [Wells Fargo Transactions Api Phrasing Overlay](https://apis.io/overlays/wells-fargo/wells-fargo-transactions-api-phrasing-overlay/)
+
 #### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
@@ -190,24 +195,26 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.wellsfargo.com)
 - [Documentation](https://developer.wellsfargo.com/documentation)
+- [Getting started](https://developer.wellsfargo.com/guides/user-guides/getting-started/getting-started)
 - [Pricing](https://www.wellsfargo.com/biz/merchant/payment-processing-pricing/)
 - [Support](https://www.wellsfargo.com/help/)
 - [Terms of service](https://www.wellsfargo.com/privacy-security/terms/)
+- [Privacy policy](https://www.wellsfargo.com/privacy-security/)
 
 ## API Evangelist rating
 
-**Kin Score 42.4** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 45.3** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 58.9 |
-| Contract quality | 64.0 |
+| Contract quality | 71.7 |
 | Contract governance | 27.3 |
-| Operational transparency | 10.5 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 16.7 |
-| Access clarity | 59.2 |
+| Access clarity | 68.1 |
 
-**Agent readiness 25.4** — agent-aware
+**Agent readiness 26.1** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -218,7 +225,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | negotiable (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
-| OpenAPI Examples | documented (partial credit) |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -232,8 +239,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 29.9** — Banking & Open Finance
+**Regulatory alignment 25.2** — Banking & Open Finance
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/wells-fargo/](https://apis.io/providers/wells-fargo/).
 
