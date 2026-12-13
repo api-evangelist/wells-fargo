@@ -91,12 +91,15 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Wells Fargo Agentic Access](https://apis.io/agentic-access/wells-fargo/wells-fargo-agentic-access/)
 
-#### JSON Schema (2)
+#### JSON Schema (5)
 
 The data models the API reads and writes.
 
+- [AccountBalance](https://apis.io/schemas/wells-fargo/wells-fargo-account-balance/)
+- [AccountListResponse](https://apis.io/schemas/wells-fargo/wells-fargo-account-list-response/)
 - [Wells Fargo ACH Payment](https://apis.io/schemas/wells-fargo/wells-fargo-ach-payment/)
 - [Wells Fargo Transaction](https://apis.io/schemas/wells-fargo/wells-fargo-transaction/)
+- [TransactionListResponse](https://apis.io/schemas/wells-fargo/wells-fargo-transaction-list-response/)
 
 #### JSON Structure (2)
 
